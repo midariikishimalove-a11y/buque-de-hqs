@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#161719"><title>Buquê de HQs</title>
+<link rel="preload" as="image" href="rotacao-00.webp?v=3">
+<style>
+*{box-sizing:border-box} :root{color:#302a24;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f5efe6} body{margin:0;min-height:100dvh} button,a{font:inherit;-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid #a96529;outline-offset:4px} 
+.shell{max-width:1340px;margin:auto;min-height:100dvh;padding:26px 40px;display:flex;flex-direction:column}.top{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;gap:10px;align-items:center;font-size:14px;letter-spacing:.12em;font-weight:700;text-transform:uppercase}.brand i{font-style:normal;color:#92714b;font-size:24px}.preview{font-size:13px;color:#766b5b;border:1px solid #ded1c0;border-radius:999px;padding:8px 13px}.main{flex:1;display:grid;grid-template-columns:minmax(180px,0.55fr) minmax(0,1.8fr) minmax(140px,0.42fr);align-items:center;gap:12px;min-height:0;position:relative}.intro{padding-left:12px;position:relative;z-index:2}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.2em;color:#8d6c49;font-weight:700;margin-bottom:18px}h1{font-family:Georgia,serif;font-weight:500;letter-spacing:-.055em;font-size:clamp(38px,4vw,56px);line-height:.93;margin:0 0 23px;color:#3c3026}h1 em{font-weight:400;color:#a4733a}p{font-size:16px;line-height:1.55;color:#786b5d;margin:0;max-width:270px}.stage{position:relative;height:min(80vh,850px);min-height:460px;isolation:isolate;border-radius:100px 100px 28px 28px;background:radial-gradient(ellipse at 48% 36%,#fffdf8 0%,#f7f0e4 58%,#e7dac8 100%);overflow:hidden;touch-action:pan-y}.stage:after{content:"";position:absolute;inset:12px;border:1px solid #bca48824;pointer-events:none;border-radius:90px 90px 20px 20px}.canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none;outline:none}.canvas:active{cursor:grabbing}.tools{display:flex;flex-direction:column;gap:10px;align-items:stretch}.tool{background:#fffaf4;border:1px solid #d9c9b4;border-radius:14px;color:#544537;font-size:14px;font-weight:600;min-height:48px;padding:11px 14px;display:flex;gap:10px;align-items:center;justify-content:center}.tool[hidden]{display:none}.tool:hover{background:#f8e8cf}.tool svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8}.hint{text-align:center;font-size:12px;color:#897a65;line-height:1.45;margin-top:6px}.bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:20px 0 0;color:#8b7863;font-size:13px}.bottom a{color:#8b612e;text-decoration:underline;text-underline-offset:3px}.tip{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);white-space:nowrap;border-radius:999px;padding:9px 16px;background:#fffaf0d9;color:#67533c;font-size:13px;box-shadow:0 3px 15px #55442912;pointer-events:none;z-index:3}.tip.hide{opacity:0}
+dialog{background:#fffaf1;border:1px solid #d9c7b1;border-radius:25px;padding:26px;max-width:min(460px,calc(100vw - 32px));width:440px;color:#403429;box-shadow:0 28px 100px #30211844}dialog::backdrop{background:#3c2b2299;backdrop-filter:blur(5px)}.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.dialog-head h2{font:500 28px Georgia,serif;margin:0}.close{border:0;border-radius:100%;background:#eee3d2;color:#624d37;width:36px;height:36px;font-size:23px}.list{display:flex;flex-direction:column;gap:9px}.list button,.list a{border:1px solid #ded0bd;border-radius:12px;background:white;display:flex;align-items:center;gap:14px;padding:9px;text-align:left;color:#493c2c;text-decoration:none}.list img{width:44px;height:64px;object-fit:cover;border-radius:2px;box-shadow:0 2px 4px #0002}.list span{display:block;font-weight:650}.list small{display:block;color:#9a8060;font-size:12px;margin-top:4px}.dialog-cover{display:block;width:130px;margin:0 auto 18px;box-shadow:0 6px 16px #4d331c30;transform:rotate(-3deg)}.dialog-text{text-align:center;max-width:none;margin:0 auto 20px}.action{background:#43362a;color:white;border:0;border-radius:12px;padding:13px 22px;font-weight:600;display:block;width:100%;text-decoration:none;text-align:center}.help{font-size:13px;color:#806e58;margin:14px auto 0;text-align:center;max-width:none}
+@media(max-width:850px){.shell{padding:18px 20px}.main{grid-template-columns:1fr;gap:13px;align-items:start}.intro{text-align:center;padding:25px 0 0}.eyebrow{display:none}h1{font-size:clamp(35px,8.6vw,62px);margin:0 0 10px;line-height:1}h1 br{display:none}h1 em{margin-left:.1em}.intro p{max-width:none;font-size:14px}.stage{height:min(68dvh,690px);min-height:390px;border-radius:52px 52px 22px 22px}.stage:after{border-radius:45px 45px 17px 17px;inset:9px}.tools{flex-direction:row;justify-content:center;flex-wrap:wrap}.tool{min-height:44px;padding:10px 13px;white-space:nowrap}.hint{display:none}.bottom{padding-top:11px;font-size:12px}.tip{bottom:10px;font-size:12px}.brand{font-size:11px}.brand i{font-size:20px}.preview{font-size:11px;padding:6px 10px}}
+
+/* Native sticky stage; ScrollTrigger maps the available travel to four full turns. */
+.scroll-runway{position:relative}
+.scroll-enabled .shell{position:sticky;top:var(--pin-top,0px);min-height:100svh;height:auto}
+.scroll-enabled .main{grid-template-columns:minmax(160px,.5fr) minmax(0,1.8fr) minmax(160px,.5fr)}
+.scroll-enabled .stage{height:min(74svh,850px);min-height:350px}
+.scroll-enabled .canvas,.scroll-enabled .stage canvas{touch-action:pan-y!important}
+.featured{display:none}
+.scroll-enabled .featured{display:flex;align-items:center;gap:11px;border:1px solid #d7c5ad;border-radius:15px;background:#fffaf3;color:#493c2c;padding:9px;text-decoration:none;min-width:0;margin-bottom:3px}
+.featured img{width:43px;height:66px;object-fit:cover;flex:none;border-radius:2px;box-shadow:0 2px 5px #35231529}
+.featured-copy{display:flex;flex-direction:column;gap:4px;min-width:0}
+.featured-copy small{color:#8b6e4c;font-size:11px}
+.featured-copy strong{font-size:15px;font-weight:650;white-space:nowrap}
+.featured-copy span{font-size:12px;color:#8a6f50}
+.featured:hover{background:#f8e8cf}
+.scroll-progress{display:none}
+.scroll-enabled .scroll-progress{display:block;height:2px;background:#dccbb6;border-radius:2px;overflow:hidden;width:100%;margin-top:4px}
+.scroll-progress span{display:block;height:100%;background:#ad8249;transform:scaleX(0);transform-origin:left center;will-change:transform}
+.scroll-enabled .hint{display:none}
+@media(max-width:850px){
+ .scroll-enabled .shell{padding:12px 14px max(12px,env(safe-area-inset-bottom));}
+ .scroll-enabled .main{grid-template-columns:1fr;gap:9px;align-items:center}
+ .scroll-enabled .intro{padding:12px 0 0}
+ .scroll-enabled h1{font-size:clamp(31px,7.9vw,48px);margin-bottom:7px}
+ .scroll-enabled .intro p{font-size:13px;line-height:1.35}
+ .scroll-enabled .stage{height:clamp(230px,calc(100svh - 300px),580px);min-height:0}
+ .scroll-enabled .tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+ .scroll-enabled .featured{grid-column:1/-1;padding:5px 9px;margin:0;gap:10px}
+ .scroll-enabled .featured img{width:32px;height:48px}
+ .scroll-enabled .featured-copy{display:grid;grid-template-columns:auto auto;align-items:baseline;gap:2px 9px}
+ .scroll-enabled .featured-copy small{grid-column:1/-1}
+ .scroll-enabled .featured-copy strong{font-size:14px}
+ .scroll-enabled .tool{font-size:11px;line-height:1.15;gap:3px;min-height:44px;padding:5px 3px;border-radius:10px;white-space:normal;flex-direction:column}
+ .scroll-enabled .tool svg{width:17px;height:17px}
+ .scroll-enabled .scroll-progress{grid-column:1/-1;margin-top:2px}
+ .scroll-enabled .bottom{font-size:10px;padding:7px 0 0}
+}
+@media(max-width:360px){.scroll-enabled .shell{padding-inline:10px}.scroll-enabled .stage{height:clamp(200px,calc(100svh - 305px),480px)}}
+
+/* One-shot, full-page aperture. Nothing remains animated after the gift opens. */
+@supports (clip-path: inset(0)){
+ @media (prefers-reduced-motion:no-preference){
+  .gift-reveal-pending .shell{clip-path:inset(calc(50% - 1px) 0)}
+  .gift-reveal-opening .shell{animation:gift-unveil 970ms cubic-bezier(.76,0,.22,1) both}
+  .gift-reveal-pending body::before,.gift-reveal-opening body::before{content:"";position:fixed;z-index:10;top:50%;left:50%;width:min(80vw,840px);height:1px;pointer-events:none;transform:translate(-50%,-50%);background:linear-gradient(90deg,transparent,#b58a51 24%,#b58a51 76%,transparent)}
+  .gift-reveal-opening body::before{animation:gift-seam 550ms ease-out both}
+  @keyframes gift-unveil{
+   0%{clip-path:inset(calc(50% - 1px) 0)}
+   100%{clip-path:inset(0)}
+  }
+  @keyframes gift-seam{
+   0%{opacity:1;transform:translate(-50%,-50%) scaleX(.8)}
+   100%{opacity:0;transform:translate(-50%,-50%) scaleX(1)}
+  }
+ }
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* Full-screen, editorial presentation designed around the original bouquet.
+   All lighting here is a static CSS backdrop, not a WebGL post-process. */
+:root{color:#eeeae2;background:#141619}
+body{background:#141619}
+button:focus-visible,a:focus-visible{outline-color:#f4cf91}
+.shell,.scroll-enabled .shell{position:relative;max-width:none;width:100%;height:100svh;min-height:max(540px,100svh);padding:clamp(18px,3vw,42px);display:grid;grid-template-rows:auto 1fr auto;gap:0;isolation:isolate;background:radial-gradient(ellipse at 50% 39%,#49443c 0%,#2b2c2c 29%,#191c20 60%,#111316 100%)}
+.scroll-enabled .shell{position:sticky;top:var(--pin-top,0px)}
+.top,.bottom,.intro,.tools{position:relative;z-index:2}
+.top{align-self:start}
+.brand{font-size:11px;letter-spacing:.2em;color:#e9ddc7}
+.brand i{color:#d7b174;font-size:21px}
+.preview{font-size:12px;color:#c6baaa;border:0;border-radius:0;padding:0;letter-spacing:.08em}
+.main,.scroll-enabled .main{display:grid;grid-template-columns:minmax(155px,1fr) minmax(0,2.65fr) minmax(160px,1fr);gap:0;position:static;align-items:end;min-height:0;padding-bottom:5vh}
+.intro{grid-column:1;padding:0;pointer-events:none;align-self:end}
+.intro h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(40px,5.3vw,86px);line-height:.94;letter-spacing:-.065em;color:#f5f1e9;margin-bottom:20px}
+.intro h1 em{color:#e0b67d;font-weight:400}
+.intro p{color:#c6beb1;line-height:1.5;font-size:14px;max-width:220px}
+.stage,.scroll-enabled .stage{position:absolute;z-index:0;inset:48px 17% 52px;height:auto;min-height:0;background:none;border:0;overflow:hidden;border-radius:0;touch-action:pan-y;isolation:isolate}
+.stage:after{inset:auto 12% 3%;height:14%;border:0;border-radius:50%;background:radial-gradient(ellipse,#0006 0%,#0002 35%,transparent 72%);z-index:-1}
+.canvas{outline:none}
+.tip{bottom:23px;color:#ddd4c5;background:#181b1ee6;border:1px solid #72644d66;box-shadow:none;font-size:11px;letter-spacing:.03em;padding:8px 14px}
+.tools,.scroll-enabled .tools{grid-column:3;justify-self:end;width:100%;max-width:185px;flex-direction:column;align-self:end;gap:7px}
+.tool{border:1px solid #75716a5e;border-radius:6px;background:#202326e8;color:#ede5d8;font-size:14px;min-height:44px;justify-content:flex-start;padding:10px 13px;gap:9px}
+.tool:hover{background:#373633;color:#ffe6c4}
+.tool svg{width:17px;height:17px;stroke:#d3b78e}
+.scroll-enabled .featured{padding:10px 0 12px;border:0;border-top:1px solid #a98d6266;border-bottom:1px solid #a98d6266;background:none;border-radius:0;box-shadow:none;align-items:center;gap:12px;margin:0 0 5px;color:#f6efe2}
+.scroll-enabled .featured:hover{background:#ffffff08}
+.featured img{width:43px;height:66px;border-radius:1px;box-shadow:0 3px 10px #0008}
+.featured-copy small{color:#bca78c;letter-spacing:.08em;font-size:10px;text-transform:uppercase}
+.featured-copy strong{font-family:Georgia,serif;color:#f0e6d2;font-size:17px;font-weight:400}
+.featured-copy span{color:#dbb984;font-size:12px}
+.scroll-enabled .scroll-progress{height:2px;margin-top:7px;background:#8b837242}
+.scroll-progress span{background:#e5b978}
+.hint{color:#bba98f}
+.bottom{padding:13px 0 0;border-top:1px solid #d8be9530;color:#b0aa9f;font-size:11px;letter-spacing:.055em}
+.bottom span:last-child{color:#c7b18d}
+dialog{background:#1e2124;border-color:#7e6c51;color:#f8efe1;box-shadow:0 28px 100px #0009}
+dialog::backdrop{background:#0d0f12bb;backdrop-filter:none}
+.close{background:#333639;color:#ede0c8}
+.list a,.list button{background:#282b2d;color:#f2e9dc;border-color:#5a554d}
+.list small{color:#c8a97d}
+@media(max-width:850px){
+ .shell,.scroll-enabled .shell{min-height:max(520px,100svh);padding:15px 17px max(12px,env(safe-area-inset-bottom));background:radial-gradient(ellipse at 50% 39%,#49443c 0%,#2b2c2d 32%,#191c20 66%,#111316 100%)}
+ .top{gap:7px}
+ .brand{font-size:10px;letter-spacing:.13em}
+ .brand i{font-size:19px}
+ .preview{font-size:10px;white-space:nowrap}
+ .main,.scroll-enabled .main{grid-template-columns:1fr;grid-template-rows:auto minmax(100px,1fr) auto;padding:12px 0 8px;gap:0;align-items:start}
+ .intro,.scroll-enabled .intro{grid-column:1;grid-row:1;padding:4px 0;text-align:center;align-self:start}
+ .intro h1,.scroll-enabled h1{font-size:clamp(33px,8.8vw,48px);line-height:1;margin:0 0 7px;letter-spacing:-.043em}
+ .intro h1 br{display:none}
+ .intro p,.scroll-enabled .intro p{font-size:14px;line-height:1.35;max-width:310px;margin:auto}
+ .stage,.scroll-enabled .stage{inset:122px 0 164px;min-height:0;height:auto}
+ .stage:after{bottom:2%}
+ .tip{bottom:2px;font-size:10px;padding:6px 10px}
+ .tools,.scroll-enabled .tools{width:100%;max-width:none;grid-row:3;grid-column:1;justify-self:stretch;align-self:end;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+ .tool,.scroll-enabled .tool{min-height:44px;font-size:12px;line-height:1.1;flex-direction:column;justify-content:center;gap:3px;padding:4px 2px;border-radius:5px;white-space:normal;text-align:center}
+ .tool svg,.scroll-enabled .tool svg{width:17px;height:17px}
+ .scroll-enabled .featured{grid-column:1/-1;gap:10px;padding:6px 0;border-top:1px solid #a98d6266;border-bottom:0;margin:0;justify-content:flex-start}
+ .scroll-enabled .featured img{width:27px;height:41px}
+ .scroll-enabled .featured-copy{display:grid;grid-template-columns:auto auto;align-items:baseline;gap:3px 10px}
+ .scroll-enabled .featured-copy small{grid-column:1/-1;font-size:9px;letter-spacing:.1em}
+ .scroll-enabled .featured-copy strong{font-size:16px}
+ .scroll-enabled .featured-copy span{font-size:11px}
+ .scroll-enabled .scroll-progress{grid-column:1/-1;margin-top:2px}
+ .bottom,.scroll-enabled .bottom{padding-top:7px;font-size:9px;letter-spacing:.035em;white-space:nowrap}
+}
+@media(max-width:360px){.shell,.scroll-enabled .shell{padding-inline:10px}.stage,.scroll-enabled .stage{inset:116px 0 155px}}
+@media(max-height:620px) and (max-width:850px){
+ .shell,.scroll-enabled .shell{min-height:max(520px,100svh);padding-top:10px}
+ .main,.scroll-enabled .main{padding-top:6px}
+ .intro h1,.scroll-enabled h1{font-size:31px}
+ .stage,.scroll-enabled .stage{top:102px;bottom:148px}
+ .tip{display:none}
+}
+
+
+/* Chapter showcase: scroll draws each individual magazine out of the bouquet. */
+[hidden]{display:none!important}
+#issueIntro h1{font-size:clamp(37px,4.8vw,68px);line-height:.98}
+#issueIntro h1 em{display:block}
+#issueIntro p{color:#e4dbcc;max-width:240px}
+#issueIntro .credits{font-size:12px;line-height:1.45;color:#c8b594;margin-top:13px}
+.scroll-enabled .featured{display:none}
+.scroll-enabled.story-detail .featured{display:flex;min-height:63px;padding:10px 12px;background:#dbb881;color:#201b16;border:1px solid #edcc99;border-radius:6px;box-shadow:0 4px 20px #0003}
+.story-detail .featured img{display:none}
+.story-detail .featured-copy small,.story-detail .featured-copy span{color:#493926;font-size:11px}
+.story-detail .featured-copy strong{color:#201b16;font-size:17px;font-weight:600}
+.scroll-enabled.story-detail .featured:hover{background:#efd0a2}
+.chapter-nav{display:none}
+.scroll-enabled .chapter-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:4px}
+.chapter-nav button{background:#202326;border:1px solid #75716a5e;color:#c8bbae;border-radius:5px;height:33px;padding:0;font-size:12px;font-weight:600;font-variant-numeric:tabular-nums}
+.chapter-nav button[aria-current="true"]{background:#dcb880;border-color:#dcb880;color:#1c1a17}
+.chapter-nav button:hover:not([aria-current="true"]){background:#3a3b39;color:#fff1dc}
+.story-detail #turn{display:none}
+@media(max-width:850px){
+ .stage,.scroll-enabled .stage{inset:131px 0 176px}
+ #issueIntro h1,.scroll-enabled #issueIntro h1{font-size:clamp(30px,8vw,43px);margin:0 0 4px}
+ #issueIntro h1 em{display:inline}
+ #issueIntro p,.scroll-enabled #issueIntro p{font-size:13px;line-height:1.3;max-width:330px}
+ #issueIntro .credits{font-size:10px;margin:5px auto 0;color:#c8b594}
+ .scroll-enabled.story-detail .featured{grid-column:1/-1;min-height:44px;margin:0;padding:5px 10px;justify-content:center;text-align:center}
+ .story-detail .featured-copy{display:flex;flex-direction:row;align-items:center;gap:9px}
+ .story-detail .featured-copy small{display:none}
+ .story-detail .featured-copy strong{font-size:15px}
+ .story-detail .featured-copy span{font-size:11px}
+ .scroll-enabled .chapter-nav{grid-column:1/-1;gap:5px;margin:0}
+ .chapter-nav button{height:30px;font-size:12px}
+ .scroll-enabled .tools{gap:5px}
+}
+@media(max-width:360px){.stage,.scroll-enabled .stage{inset:139px 0 174px}}
+@media(max-height:620px) and (max-width:850px){.stage,.scroll-enabled .stage{top:112px;bottom:169px}#issueIntro p,.scroll-enabled #issueIntro p{font-size:12px}#issueIntro .credits{font-size:10px}}
+
+</style>
+<script>
+/* A lightweight first-load reveal; fail open if the first image is delayed. */
+window.bouquetRevealReady=new Promise(resolve=>{
+ const root=document.documentElement;
+ if(!CSS.supports('clip-path','inset(0)')||matchMedia('(prefers-reduced-motion: reduce)').matches){resolve();return}
+ let started=false,finished=false,finishTimer;
+ const finish=()=>{
+  if(finished)return;finished=true;
+  clearTimeout(finishTimer);clearTimeout(startTimer);
+  root.classList.remove('gift-reveal-pending','gift-reveal-opening');
+  window.removeEventListener('bouquet-front-ready',open);
+  root.removeEventListener('animationend',onEnd);resolve()
+ };
+ const onEnd=e=>{if(e.animationName==='gift-unveil')finish()};
+ const open=()=>{
+  if(started||finished)return;started=true;clearTimeout(startTimer);
+  root.classList.replace('gift-reveal-pending','gift-reveal-opening');
+  finishTimer=setTimeout(finish,1150)
+ };
+ root.classList.add('gift-reveal-pending');
+ root.addEventListener('animationend',onEnd);
+ window.addEventListener('bouquet-front-ready',open,{once:true});
+ const startTimer=setTimeout(open,650)
+});
+</script>
+</head>
+<body><div class="scroll-runway" id="scrollRunway"><div class="shell">
+<header class="top"><div class="brand"><i aria-hidden="true">✦</i> Para você</div><span class="preview">Vampira &amp; Gambit</span></header>
+<main class="main">
+<section class="intro"><div id="homeIntro"><h1>Um buquê<br> de <em>HQs.</em></h1><p id="instructions">Role para retirar as revistas. Toque em uma HQ para ler.</p></div><div id="issueIntro" hidden><h1>Capítulo <em id="issueNumber">01</em></h1><p id="issueDescription"></p><p class="credits" id="issueCredits"></p></div></section>
+<section class="stage" aria-label="Buquê tridimensional interativo"><canvas class="canvas" id="scene" tabindex="0" aria-label="Modelo 3D do buquê. Use as setas para girar ou escolha uma HQ na lista."></canvas><div class="tip" id="tip">Arraste para explorar em 360°</div></section>
+<aside class="tools" aria-label="Controles do buquê">
+<a class="featured" id="featured" href="https://drive.google.com/file/d/1rbWXEARx-hMCJmWRwm07yOvjDA3SA4FF/view?usp=drive_link" target="_blank" rel="noopener noreferrer"><img id="featuredCover" src="capas-vampira-gambit-01.jpeg" alt=""><div class="featured-copy"><small>Vampira &amp; Gambit</small><strong id="featuredTitle">Ler capítulo 01</strong><span>Google Drive</span></div></a>
+<button class="tool" id="reset"><svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 3 7M4 4v7h7"/></svg> Vista frontal</button>
+<button class="tool" id="turn"><svg viewBox="0 0 24 24"><path d="M3 12c0-4 18-4 18 0s-18 4-18 0M18 8l3 4-3 4M12 3v3m0 12v3"/></svg> Girar</button>
+<button class="tool" id="choose"><svg viewBox="0 0 24 24"><path d="M6 4h13v16H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 13h13M8 8h7m-7 3h5"/></svg> Ver HQs</button>
+<button class="tool" id="quality" hidden aria-pressed="false" title="Alternar para a rotação leve"><svg viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-12h-8l1-8Z"/></svg> Modo leve</button>
+<div class="hint">5 capítulos · Vampira &amp; Gambit</div><nav class="chapter-nav" aria-label="Ir para um capítulo"><button type="button" data-chapter="0" aria-label="Mostrar capítulo 01">01</button><button type="button" data-chapter="1" aria-label="Mostrar capítulo 02">02</button><button type="button" data-chapter="2" aria-label="Mostrar capítulo 03">03</button><button type="button" data-chapter="3" aria-label="Mostrar capítulo 04">04</button><button type="button" data-chapter="4" aria-label="Mostrar capítulo 05">05</button></nav><div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div></aside>
+</main>
+<footer class="bottom"><span>De coração, para você.</span><span>Vampira &amp; Gambit · 5 capítulos</span></footer></div></div>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialogTitle"></h2><button class="close" id="close" aria-label="Fechar">×</button></div><div id="dialogBody"></div></dialog>
+<script src="scene.js?v=8"></script>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
+<script src="gsap.min.js"></script>
+<script src="ScrollTrigger.min.js"></script>
+<script type="module" src="scroll.js?v=3"></script>
+<script type="module" src="realistic.js?v=8"></script>
+</body></html>
